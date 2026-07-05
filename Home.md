@@ -11,4 +11,5 @@ Cloud synchronisieren kannst.
 - **[[Kernkonzepte]]** — Kategorien, Felder, Vererbung, Verknüpfungen.
 - **Module** — [[Modul Worldbuilding]], [[Modul Schreiben]], [[Modul Notizen]].
 - **[[Export]]** — deine Welt als Markdown oder JSON herausgeben.
+- **[[Kompilieren]]** — dein Manuskript zu einem Dokument zusammenfügen.
 - **[[FAQ]]** — häufige Fragen und Problemlösungen.

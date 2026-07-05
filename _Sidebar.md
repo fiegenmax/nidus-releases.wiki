@@ -10,4 +10,5 @@
 - [[Modul Notizen]]
 
 - [[Export]]
+- [[Kompilieren]]
 - [[FAQ]]
