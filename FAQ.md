@@ -18,7 +18,7 @@ Projektdateien bleiben in deinem eigenen Ordner.
 
 ---
 
-## Mein System warnt vor einem unbekannten Herausgeber — was tun?
+## Mein System warnt vor einem unbekannten Herausgeber. Ist das gefährlich?
 
 Nidus ist noch nicht signiert. Dein System weist deshalb beim ersten Start
 darauf hin, dass der Herausgeber unbekannt ist. Das liegt nicht an einem
@@ -36,6 +36,25 @@ Warnung. Wie du daran vorbeikommst, hängt vom System ab:
   ausführbar sein (`chmod +x`).
 
 Der ganze Ablauf für alle drei Systeme steht unter [[Erste Schritte]].
+
+## Der Download oder die Installation schlägt fehl. Kann das am Virenscanner liegen?
+
+Ja. Weil Nidus noch nicht signiert ist, stufen manche Virenscanner den Download
+oder die Installation vorsorglich als verdächtig ein und brechen sie ab. Leider oft sogar ohne klare Fehlermeldung. Bekannt ist das zum Beispiel von **G DATA** samt dessen
+**WebProtection**, andere Scanner können sich ähnlich verhalten.
+
+Wenn Herunterladen oder Installieren scheitert und du keinen anderen Grund
+findest, hilft dieser Weg:
+
+1. Alle Bereiche deines Virenscanners vorübergehend **deaktivieren** (bei G DATA
+   auch die WebProtection).
+2. Den PC einmal **neu starten**.
+3. Nidus erneut herunterladen und installieren.
+4. Danach den Virenscanner wieder **einschalten**.
+
+Nidus läuft lokal und schickt nichts an einen Server. Der Alarm ist ein
+Fehlalarm wegen der fehlenden Signatur, kein Hinweis auf Schadsoftware. Sobald
+Nidus signiert ist, sollte das Problem verschwinden.
 
 ## Wie sichere ich mein Projekt?
 
