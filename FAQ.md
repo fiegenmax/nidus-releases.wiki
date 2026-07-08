@@ -18,13 +18,24 @@ Projektdateien bleiben in deinem eigenen Ordner.
 
 ---
 
-## Windows warnt vor „Unbekannter Herausgeber" — was tun?
+## Mein System warnt vor einem unbekannten Herausgeber — was tun?
 
-Beim ersten Start zeigt Windows eine blaue SmartScreen-Warnung
-(„Der Computer wurde durch Windows geschützt", „Unbekannter Herausgeber"). Das
-liegt daran, dass Nidus noch nicht signiert ist, nicht an einem Problem mit der
-Datei. Klick auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
-Der ganze Ablauf steht unter [[Erste Schritte]].
+Nidus ist noch nicht signiert. Dein System weist deshalb beim ersten Start
+darauf hin, dass der Herausgeber unbekannt ist. Das liegt nicht an einem
+Problem mit der Datei, und automatische Updates laufen später ohne diese
+Warnung. Wie du daran vorbeikommst, hängt vom System ab:
+
+- **Windows** zeigt eine blaue SmartScreen-Warnung („Der Computer wurde durch
+  Windows geschützt"). Klick auf **Weitere Informationen** und dann auf
+  **Trotzdem ausführen**.
+- **macOS** meldet, die App sei „beschädigt" oder nicht überprüfbar. Klick im
+  Ordner **Programme** mit **Rechtsklick** auf **Nidus**, wähle **Öffnen** und
+  bestätige. Falls das nicht hilft, im Terminal
+  `xattr -dr com.apple.quarantine /Applications/Nidus.app` ausführen.
+- **Linux** braucht keine solche Freigabe; hier muss nur die AppImage-Datei
+  ausführbar sein (`chmod +x`).
+
+Der ganze Ablauf für alle drei Systeme steht unter [[Erste Schritte]].
 
 ## Wie sichere ich mein Projekt?
 

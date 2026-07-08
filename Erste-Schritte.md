@@ -5,25 +5,68 @@ installieren, ein Projekt anlegen.
 
 ## 1. Nidus herunterladen
 
-Lade die Installationsdatei herunter:
+Nidus läuft unter Windows, macOS und Linux. Lade die Datei für dein System:
 
-**[Nidus-Setup-Windows.exe](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Setup-Windows.exe)**
+- **Windows:** [Nidus-Setup-Windows.exe](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Setup-Windows.exe)
+- **macOS (Apple Silicon, M1 und neuer):** [Nidus-macOS-aarch64.dmg](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-macOS-aarch64.dmg)
+- **Linux (x86_64):** [Nidus-Linux-x86_64.AppImage](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Linux-x86_64.AppImage)
 
-Das ist die einzige Datei, die du brauchst. Nidus läuft aktuell unter Windows.
+Das ist jeweils die einzige Datei, die du brauchst. Für Macs mit Intel-Prozessor
+gibt es noch keine eigene Version.
 
 ## 2. Installieren
+
+Nidus ist noch nicht signiert. Dein System weist deshalb beim ersten Start
+darauf hin, dass der Herausgeber unbekannt ist — das liegt nicht an einem
+Problem mit der Datei. Wie du daran vorbeikommst, hängt vom System ab.
+Automatische Updates laufen später ohne diese Warnung.
+
+### Windows
 
 Doppelklick auf die heruntergeladene Datei startet die Installation.
 
 Beim ersten Start zeigt Windows eine blaue SmartScreen-Warnung mit dem Text
 „Der Computer wurde durch Windows geschützt" und dem Hinweis „Unbekannter
-Herausgeber". Das liegt daran, dass Nidus noch nicht signiert ist, nicht an
-einem Problem mit der Datei. So geht es weiter:
+Herausgeber". So geht es weiter:
 
 1. Auf **Weitere Informationen** klicken.
 2. Dann auf **Trotzdem ausführen**.
 
 Danach installiert und startet Nidus normal.
+
+### macOS
+
+Öffne die geladene `.dmg` und zieh **Nidus** in den Ordner **Programme**.
+
+Beim ersten Start meldet macOS, die App sei „beschädigt" oder könne nicht auf
+Schadsoftware geprüft werden. Das ist derselbe Hinweis auf die fehlende
+Signatur. So startest du trotzdem:
+
+1. Im Ordner **Programme** mit **Rechtsklick** (oder Ctrl-Klick) auf **Nidus**
+   klicken.
+2. Im Menü **Öffnen** wählen und den Hinweis bestätigen.
+
+Falls die Meldung sich so nicht wegklicken lässt, hilft ein Befehl im Terminal:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Nidus.app
+```
+
+Danach öffnet sich Nidus wie jede andere App per Doppelklick.
+
+### Linux
+
+Nidus kommt als **AppImage**. Mach die Datei einmal ausführbar und starte sie:
+
+```sh
+chmod +x Nidus-Linux-x86_64.AppImage
+./Nidus-Linux-x86_64.AppImage
+```
+
+**Voraussetzung:** Auf dem System muss **WebKitGTK** (`libwebkit2gtk-4.1`)
+installiert sein. Auf den meisten aktuellen Desktop-Distributionen ist das
+schon der Fall; falls Nidus nicht startet, installiere das Paket über deinen
+Paketmanager. Automatische Updates ersetzen später die AppImage-Datei selbst.
 
 ## 3. Ein Projekt anlegen
 
