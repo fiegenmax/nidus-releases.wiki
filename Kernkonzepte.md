@@ -26,7 +26,9 @@ Ein Feld hat einen Typ, der bestimmt, was du eintragen kannst:
 - **Ja/Nein** — ein einfacher Schalter
 - **Auswahl** und **Mehrfachauswahl** — aus einer Liste, die du selbst festlegst
 - **Bild**
-- **Verknüpfung** — ein Verweis auf andere Einträge
+
+Einträge miteinander zu **verknüpfen**, ist dagegen kein Feldtyp, sondern eine
+eigene Funktion an jedem Eintrag — siehe unten.
 
 Welche Felder eine Kategorie hat, gestaltest du im Reiter **Vorlage & Felder**.
 Mehr dazu unter [[Modul Worldbuilding]].
@@ -51,17 +53,30 @@ ausgefüllt. Alle Einträge einer Kategorie siehst du in deren Reiter
 
 ## Verknüpfungen und Rückverweise
 
-Über ein Verknüpfungs-Feld verbindest du Einträge miteinander: Du trägst bei
-einer Figur ihre Heimat ein, ihren Orden, ihre Feinde. Beim Ausfüllen suchst du
-den Ziel-Eintrag oder legst ihn direkt neu an.
+Jeder Eintrag hat eine feste Zone **Verknüpfungen**. Dort verbindest du ihn mit
+anderen Einträgen (eine Figur mit ihrer Heimat, ihrem Orden, ihren Feinden). Du
+suchst den Ziel-Eintrag oder legst ihn direkt neu an und kannst der Verbindung
+eine frei gewählte **Rolle** geben (etwa „Heimat" oder „Feind"). Rollen, die du
+schon vergeben hast, schlägt Nidus wieder vor, und gleiche Rollen werden
+zusammen gruppiert. Eine Rolle ist optional; ohne sie stehen die Verweise unter
+„Verwandt".
 
-Den Weg zurück musst du nicht selbst pflegen. Verknüpfst du eine Figur mit einem
-Ort, erscheint beim Ort automatisch ein Rückverweis unter **Verweise hierauf**.
-So kommst du von beiden Seiten an die Verbindung, ohne sie doppelt einzutragen.
+Verknüpfungen hängen an den Einträgen selbst, nicht an ihren Titeln. Benennst du
+einen Eintrag um, bleibt die Verbindung erhalten.
+
+Neben dieser Zone kannst du Einträge auch **mitten im Fließtext** erwähnen: In
+einem langen Textfeld tippst du `[[` und wählst aus der Liste den gemeinten
+Eintrag. Aus so einer Erwähnung wird ein Verweis auf ihn.
+
+Den Weg zurück musst du nie selbst pflegen. Verknüpfst oder erwähnst du eine
+Figur bei einem Ort, erscheint beim Ort automatisch ein Rückverweis unter
+**Verweise hierauf**, mit der Rolle dahinter (etwa „als Heimat") oder dem
+Hinweis „erwähnt". So kommst du von beiden Seiten an die Verbindung, ohne sie
+doppelt einzutragen.
 
 ## Deine Daten
 
-Ein Projekt ist ein Ordner mit lesbaren Dateien — je eine Datei pro Eintrag, pro
+Ein Projekt ist ein Ordner mit lesbaren Dateien. Eine Datei pro Eintrag, pro
 Szene, pro Notiz. Nichts steckt in einer undurchsichtigen Datenbank. Das macht
 den Ordner cloud-tauglich (siehe [[Erste Schritte]]) und sorgt dafür, dass deine
 Welt dir gehört, auch außerhalb von Nidus.

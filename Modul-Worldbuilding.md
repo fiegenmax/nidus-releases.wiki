@@ -28,14 +28,15 @@ Wählst du eine Kategorie aus, hat sie zwei Reiter:
 ### Felder anlegen und einstellen
 
 Im Reiter **Vorlage & Felder** fügst du über **Feld hinzufügen** ein Feld hinzu
-und wählst seinen Typ (Text, Zahl, Datum, Ja/Nein, Auswahl, Bild, Verknüpfung
-und weitere). Zu jedem Feld gehören eine **Bezeichnung**, wahlweise ein
-**Hilfetext** und die Angabe, ob es ein **Pflichtfeld** ist.
+und wählst seinen Typ (Text, Zahl, Datum, Ja/Nein, Auswahl, Bild und weitere). Zu
+jedem Feld gehören eine **Bezeichnung**, wahlweise ein **Hilfetext** und die
+Angabe, ob es ein **Pflichtfeld** ist.
 
 - **Auswahl** und **Mehrfachauswahl** bekommen eine Liste von **Optionen**, die
   du selbst pflegst.
-- Bei einer **Verknüpfung** wählst du die **Ziel-Kategorie** (oder lässt alle
-  zu) und ob mehrere Verweise erlaubt sind.
+
+Verknüpfungen zwischen Einträgen sind kein Feldtyp: Du legst sie nicht in der
+Vorlage an, sondern direkt am Eintrag (siehe unten und [[Kernkonzepte]]).
 
 Geerbte Felder erscheinen getrennt von den eigenen und tragen den Hinweis, von
 welcher Kategorie sie kommen. Ein geerbtes Feld kannst du **ausblenden** oder
@@ -53,14 +54,25 @@ Felder und Bausteine auf einer Fläche an. Sie bildet die Vorlage für alle Eint
 Öffnest du einen Eintrag, gibst du ihm oben einen **Titel** und füllst darunter
 seine Felder aus. Ein Klick auf ein Feld schaltet es zum Bearbeiten frei.
 
-Ein Verknüpfungs-Feld füllst du, indem du den Ziel-Eintrag suchst; findest du
-ihn nicht, legst du ihn direkt aus dem Feld heraus neu an. Rückverweise von
-anderen Einträgen erscheinen unter **Verweise hierauf** und zeigen, über welches
-Feld die Verbindung läuft.
-
 Leere Felder kannst du ein- und ausblenden, um einen Eintrag aufgeräumt zu
 halten. Ein **Bild**-Feld befüllst du über **Bild wählen** und tauschst oder
 entfernst es später.
+
+### Einträge verknüpfen
+
+Jeder Eintrag hat eine eigene Zone **Verknüpfungen**. Über **+ Verknüpfung**
+suchst du den Ziel-Eintrag; findest du ihn nicht, legst du ihn direkt von hier
+aus neu an. Jeder Verbindung kannst du eine frei getippte **Rolle** geben (etwa
+„Enemy" oder „Lover"). Bereits vergebene Rollen werden vorgeschlagen, gleiche
+Rollen zusammen gruppiert; ohne Rolle steht ein Verweis unter „Verwandt". Mit
+**Bearbeiten** änderst oder entfernst du bestehende Verknüpfungen, mit **Fertig**
+schließt du die Bearbeitung ab.
+
+Zusätzlich kannst du Einträge **im Fließtext** erwähnen: In einem langen
+Textfeld tippst du `[[` und wählst den gemeinten Eintrag aus der Liste.
+
+Rückverweise von anderen Einträgen erscheinen darunter unter **Verweise
+hierauf**. Du musst sie nicht selbst pflegen, sie entstehen von allein.
 
 ## Das Layout eines Eintrags anpassen
 
