@@ -121,7 +121,7 @@ Beim ersten Öffnen der Module führt dich jeweils eine kleine **Tour** durch di
 wichtigsten Handgriffe. Du kannst sie pro Projekt abschalten und in den
 Einstellungen im Reiter **Hilfe** wieder einschalten.
 
-Fast alles erreichst du auch über die **Command-Bar**. Öffne sie mit **Strg+P**
-(auf dem Mac **Cmd+P**), tippe los und springe zu einem Modul, einem Eintrag,
-einer Szene oder einer Aktion. Zwischen den Modulen wechselst du zusätzlich mit
-**Strg+1** bis **Strg+5**.
+Fast alles erreichst du auch über die **[[Command Bar]]**. Öffne sie mit
+**Strg+P** (auf dem Mac **Cmd+P**), tippe los und springe zu einem Modul, einem
+Eintrag, einer Szene oder einer Aktion. Zwischen den Modulen wechselst du
+zusätzlich mit **Strg+1** bis **Strg+5**.

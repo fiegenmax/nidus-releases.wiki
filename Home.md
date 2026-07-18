@@ -7,9 +7,10 @@ Cloud synchronisieren kannst.
 
 ## Wo anfangen
 
-- **[[Erste Schritte]]** — herunterladen, installieren, erstes Projekt anlegen.
-- **[[Kernkonzepte]]** — Kategorien, Felder, Vererbung, Verknüpfungen.
+- **[[Erste Schritte]]:** herunterladen, installieren, erstes Projekt anlegen.
+- **[[Kernkonzepte]]:** Kategorien, Felder, Vererbung, Verknüpfungen.
 - **Module:** [[Modul Worldbuilding]], [[Modul Schreiben]], [[Modul Planen]], [[Modul Notizen]].
-- **[[Export]]** — deine Welt als Markdown oder JSON herausgeben.
-- **[[Kompilieren]]** — dein Manuskript zu einem Dokument zusammenfügen.
-- **[[FAQ]]** — häufige Fragen und Problemlösungen.
+- **[[Command Bar]]:** alles per Tastatur finden und ausführen.
+- **[[Export]]:** deine Welt als Markdown oder JSON herausgeben.
+- **[[Kompilieren]]:** dein Manuskript zu einem Dokument zusammenfügen.
+- **[[FAQ]]:** häufige Fragen und Problemlösungen.

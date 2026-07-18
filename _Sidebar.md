@@ -10,6 +10,7 @@
 - [[Modul Planen]]
 - [[Modul Notizen]]
 
+- [[Command Bar]]
 - [[Export]]
 - [[Kompilieren]]
 - [[FAQ]]
