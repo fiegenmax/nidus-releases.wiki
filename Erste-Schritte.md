@@ -9,7 +9,8 @@ Nidus läuft unter Windows, macOS und Linux. Lade die Datei für dein System:
 
 - **Windows:** [Nidus-Setup-Windows.exe](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Setup-Windows.exe)
 - **macOS (Apple Silicon, M1 und neuer):** [Nidus-macOS-aarch64.dmg](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-macOS-aarch64.dmg)
-- **Linux (x86_64):** [Nidus-Linux-x86_64.AppImage](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Linux-x86_64.AppImage)
+- **Linux (Ubuntu/Debian, empfohlen):** [Nidus-Linux-amd64.deb](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Linux-amd64.deb)
+- **Linux (andere Distributionen):** [Nidus-Linux-x86_64.AppImage](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Linux-x86_64.AppImage)
 
 Das ist jeweils die einzige Datei, die du brauchst. Für Macs mit Intel-Prozessor
 gibt es noch keine eigene Version.
@@ -56,17 +57,27 @@ Danach öffnet sich Nidus wie jede andere App per Doppelklick.
 
 ### Linux
 
-Nidus kommt als **AppImage**. Mach die Datei einmal ausführbar und starte sie:
+Auf **Ubuntu und Debian** nimmst du am besten das **.deb-Paket**. Installiere es
+über den Paketmanager, der die nötigen Bibliotheken gleich mitbringt:
+
+```sh
+sudo apt install ./Nidus-Linux-amd64.deb
+```
+
+Alternativ öffnest du die Datei per Doppelklick im Software-Center. Automatische
+Updates fragen später per System-Dialog nach deinem Passwort.
+
+Auf **anderen Distributionen** nimmst du das **AppImage**. Mach die Datei einmal
+ausführbar und starte sie:
 
 ```sh
 chmod +x Nidus-Linux-x86_64.AppImage
 ./Nidus-Linux-x86_64.AppImage
 ```
 
-**Voraussetzung:** Auf dem System muss **WebKitGTK** (`libwebkit2gtk-4.1`)
-installiert sein. Auf den meisten aktuellen Desktop-Distributionen ist das
-schon der Fall; falls Nidus nicht startet, installiere das Paket über deinen
-Paketmanager. Automatische Updates ersetzen später die AppImage-Datei selbst.
+Dafür muss **WebKitGTK** auf dem System liegen; auf den meisten aktuellen
+Desktops ist das schon der Fall. Beachte: Auf Ubuntu 24.04 und neuer startet das
+AppImage nicht (leeres Fenster). Nimm dort das .deb-Paket.
 
 ## 3. Ein Projekt anlegen
 
@@ -90,13 +101,27 @@ hattest, erscheinen unter **Zuletzt benutzt** und sind mit einem Klick wieder da
 
 ## 5. Was es in Nidus gibt
 
-Nidus ist in Module aufgeteilt. Du musst nicht alle nutzen.
+Nidus ist in Module aufgeteilt, die alle bereitstehen. Womit du arbeitest,
+entscheidest du selbst.
 
-- **[[Modul Worldbuilding]]** — der Kern. Hier baust du Kategorien wie Person,
+- **[[Modul Worldbuilding]]:** der Kern. Hier baust du Kategorien wie Person,
   Ort oder Volk, gibst ihnen eigene Felder und legst verknüpfte Einträge an.
-- **[[Modul Schreiben]]** — ein Manuskript aus Ordnern und Szenen, geschrieben
+- **[[Modul Schreiben]]:** ein Manuskript aus Ordnern und Szenen, geschrieben
   in einem Editor mit Fokusmodus und Rechtschreibprüfung.
-- **[[Modul Notizen]]** — lose Notizen und Boards, die du mit Einträgen und
+- **[[Modul Planen]]:** die Handlung als Gliederung, Korkbrett und Zeitlinie
+  entwerfen, mit Szenen-Karten, Beats und Erzählsträngen.
+- **[[Modul Notizen]]:** lose Notizen und Boards, die du mit Einträgen und
   Szenen verknüpfen kannst.
 
 Wie das Datenmodell dahinter funktioniert, steht unter [[Kernkonzepte]].
+
+## 6. Schneller Zugriff und erste Hilfe
+
+Beim ersten Öffnen der Module führt dich jeweils eine kleine **Tour** durch die
+wichtigsten Handgriffe. Du kannst sie pro Projekt abschalten und in den
+Einstellungen im Reiter **Hilfe** wieder einschalten.
+
+Fast alles erreichst du auch über die **Command-Bar**. Öffne sie mit **Strg+P**
+(auf dem Mac **Cmd+P**), tippe los und springe zu einem Modul, einem Eintrag,
+einer Szene oder einer Aktion. Zwischen den Modulen wechselst du zusätzlich mit
+**Strg+1** bis **Strg+5**.

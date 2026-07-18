@@ -32,8 +32,9 @@ Warnung. Wie du daran vorbeikommst, hängt vom System ab:
   Ordner **Programme** mit **Rechtsklick** auf **Nidus**, wähle **Öffnen** und
   bestätige. Falls das nicht hilft, im Terminal
   `xattr -dr com.apple.quarantine /Applications/Nidus.app` ausführen.
-- **Linux** braucht keine solche Freigabe; hier muss nur die AppImage-Datei
-  ausführbar sein (`chmod +x`).
+- **Linux** braucht keine solche Freigabe. Auf Ubuntu und Debian installierst du
+  das **.deb-Paket**, auf anderen Distributionen machst du das **AppImage**
+  ausführbar (`chmod +x`).
 
 Der ganze Ablauf für alle drei Systeme steht unter [[Erste Schritte]].
 
@@ -81,6 +82,13 @@ bleibt.
 Am einfachsten vermeidest du das, indem du ein Projekt nicht gleichzeitig auf
 zwei Geräten offen hältst und die Cloud fertig synchronisieren lässt, bevor du
 auf dem nächsten Gerät weiterarbeitest.
+
+## Kann ich das Aussehen ändern?
+
+Ja. In den Einstellungen unter **Darstellung** wählst du ein **Theme**. Neben den
+hellen und dunklen Grundthemes gibt es die drei dunkelgrünen Varianten
+**Moorhexe**, **Krähenfeder** und **Nebelmoor**. Im **Theme-Editor** baust du dir
+außerdem ein eigenes Theme, wahlweise ausgehend von einer Vorlage.
 
 ## Wie aktualisiere ich Nidus?
 

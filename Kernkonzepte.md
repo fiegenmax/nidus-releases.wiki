@@ -74,6 +74,10 @@ Figur bei einem Ort, erscheint beim Ort automatisch ein Rückverweis unter
 Hinweis „erwähnt". So kommst du von beiden Seiten an die Verbindung, ohne sie
 doppelt einzutragen.
 
+Dasselbe gilt für Szenen im [[Modul Schreiben]]: Erwähnst oder verknüpfst du
+einen Eintrag in einer Szene, taucht die Szene beim Eintrag unter **Verweise
+hierauf** auf, mit einem direkten Sprung dorthin.
+
 ## Deine Daten
 
 Ein Projekt ist ein Ordner mit lesbaren Dateien. Eine Datei pro Eintrag, pro

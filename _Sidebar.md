@@ -7,6 +7,7 @@
 **Module**
 - [[Modul Worldbuilding]]
 - [[Modul Schreiben]]
+- [[Modul Planen]]
 - [[Modul Notizen]]
 
 - [[Export]]
