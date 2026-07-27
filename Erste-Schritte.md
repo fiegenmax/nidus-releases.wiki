@@ -8,12 +8,19 @@ installieren, ein Projekt anlegen.
 Nidus läuft unter Windows, macOS und Linux. Lade die Datei für dein System:
 
 - **Windows:** [Nidus-Setup-Windows.exe](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Setup-Windows.exe)
-- **macOS (Apple Silicon, M1 und neuer):** [Nidus-macOS-aarch64.dmg](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-macOS-aarch64.dmg)
+- **macOS mit Apple Silicon (M1 und neuer):** [Nidus-macOS-aarch64.dmg](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-macOS-aarch64.dmg)
+- **macOS mit Intel-Prozessor:** [Nidus-macOS-x86_64.dmg](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-macOS-x86_64.dmg)
 - **Linux (Ubuntu/Debian, empfohlen):** [Nidus-Linux-amd64.deb](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Linux-amd64.deb)
 - **Linux (andere Distributionen):** [Nidus-Linux-x86_64.AppImage](https://github.com/fiegenmax/nidus-releases/releases/latest/download/Nidus-Linux-x86_64.AppImage)
 
-Das ist jeweils die einzige Datei, die du brauchst. Für Macs mit Intel-Prozessor
-gibt es noch keine eigene Version.
+Das ist jeweils die einzige Datei, die du brauchst.
+
+Welche der beiden Mac-Dateien deine ist, verrät dir das Apfel-Menü oben links
+unter **Über diesen Mac**: Steht dort bei **Chip** ein Apple M1 oder neuer,
+nimmst du die `aarch64`-Datei; steht dort **Prozessor** mit einem Intel Core,
+nimmst du die `x86_64`-Datei. Landest du auf einem Intel-Mac versehentlich bei
+der `aarch64`-Datei, meldet macOS beim Start „Dieses Programm wird auf diesem
+Mac nicht unterstützt" — dann einfach die `x86_64`-Datei holen.
 
 ## 2. Installieren
 

@@ -33,6 +33,24 @@ Unten oder rechts vom Text liegt das Metadaten-Panel mit den Reitern
 im Kategorie-Editor gestaltest. Neben dem Text kannst du außerdem **Randnotizen**
 anheften: Text markieren und anheften oder in die Randspalte doppelklicken.
 
+## Die Manuskript-Übersicht
+
+Neben dem Editor gibt es eine tabellarische Übersicht über das ganze Manuskript:
+Oben in der Schreibfläche wechselst du zwischen **Editor** und **Übersicht**. Die
+Übersicht zeigt eine Zeile je Ordner und Szene — mit Status, Wortzahl, einem
+Notiz-Hinweis und „Zuletzt geändert". Ordner-Zeilen fassen ihren Teilbaum
+zusammen (Wortsumme und wie viele Szenen fertig sind); die Summenzeile unten
+zählt den sichtbaren Ausschnitt.
+
+- **Eingrenzen:** Ein Klick auf einen Ordner im Baum links zeigt nur dessen
+  Inhalt; über die Leiste darüber kommst du zurück zum ganzen Manuskript.
+- **Status direkt setzen:** Den Szenen-Status änderst du direkt in der Zeile —
+  ohne die Szene zu öffnen.
+- **Zur Szene springen:** Ein Klick auf eine Szenen-Zeile öffnet sie im Editor.
+
+Der gewählte Modus (Editor/Übersicht) bleibt gespeichert; sobald du eine Szene
+auswählst — auch über die Suche —, landest du wieder im Editor.
+
 ## Fokus-Modus
 
 Der **Fokus-Modus** blendet alles außer dem Text aus. Du stellst die Textbreite,

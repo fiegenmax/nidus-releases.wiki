@@ -87,7 +87,9 @@ auf dem nächsten Gerät weiterarbeitest.
 
 Ja. In den Einstellungen unter **Darstellung** wählst du ein **Theme**. Neben den
 hellen und dunklen Grundthemes gibt es die drei dunkelgrünen Varianten
-**Moorhexe**, **Krähenfeder** und **Nebelmoor**. Im **Theme-Editor** baust du dir
+**Moorhexe**, **Krähenfeder** und **Nebelmoor** sowie das Paletten-Trio
+**Rabenblüte** (Schwarz mit Orchideen-Rosé), **Irrlicht** (Kohle mit Limonen-Neon)
+und **Nachtbeere** (Pflaume mit Petrol). Im **Theme-Editor** baust du dir
 außerdem ein eigenes Theme, wahlweise ausgehend von einer Vorlage.
 
 ## Wie aktualisiere ich Nidus?

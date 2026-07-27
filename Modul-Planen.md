@@ -72,7 +72,13 @@ unangetastet.
 **Struktur-Vorlage** legt einen ganzen Satz solcher Beats über den Plan. Mitgeliefert
 sind Drei-Akt, Save the Cat, Heldenreise und der 7-Punkt-Aufbau, jeweils mit
 einem Guide, der die einzelnen Beats erklärt. Eine angewendete Vorlage nimmst du
-über „Beats entfernen" rückstandsfrei wieder heraus.
+über „Beats entfernen" wieder heraus; von der Vorlage angelegte Abschnitte und
+übernommene Abschnitts-Namen bleiben dabei bestehen.
+
+Wendest du eine Vorlage auf einen Plan mit bestehenden Abschnitten an, fragt
+Nidus nach: Auf Wunsch übernimmt der Plan die Abschnitts-Namen der Vorlage
+(ersetzt die Namen der obersten Ebene; nicht rückgängig zu machen). Ohne diese
+Option bleiben alle Abschnitts-Namen unverändert.
 
 Einer Karte weist du Beats im Bearbeiten-Popover zu. Einen fertigen Plan sicherst
 du über „Als Vorlage speichern" als eigene Vorlage und verwendest ihn in anderen
