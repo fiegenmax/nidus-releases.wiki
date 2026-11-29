@@ -20,7 +20,7 @@ unter **Über diesen Mac**: Steht dort bei **Chip** ein Apple M1 oder neuer,
 nimmst du die `aarch64`-Datei; steht dort **Prozessor** mit einem Intel Core,
 nimmst du die `x86_64`-Datei. Landest du auf einem Intel-Mac versehentlich bei
 der `aarch64`-Datei, meldet macOS beim Start „Dieses Programm wird auf diesem
-Mac nicht unterstützt" — dann einfach die `x86_64`-Datei holen.
+Mac nicht unterstützt". Hol dir dann die `x86_64`-Datei.
 
 ## 2. Installieren
 
@@ -124,9 +124,15 @@ Wie das Datenmodell dahinter funktioniert, steht unter [[Kernkonzepte]].
 
 ## 6. Schneller Zugriff und erste Hilfe
 
-Beim ersten Öffnen der Module führt dich jeweils eine kleine **Tour** durch die
-wichtigsten Handgriffe. Du kannst sie pro Projekt abschalten und in den
-Einstellungen im Reiter **Hilfe** wieder einschalten.
+Beim ersten Öffnen der Module zeigen dir kurze **Tipps** am Rand, wo was liegt:
+eine kleine Notiz neben der Stelle, um die es geht. Einen weiteren Tipp gibt es,
+wenn du zum ersten Mal eine Szene, die Manuskript-Übersicht, eine Kategorie, einen
+Eintrag oder deinen Anker-Plan öffnest. Mit ✕ schließt du sie für
+diese Ansicht, mit „Tipps ausschalten" für das ganze Projekt. In den
+Einstellungen im Reiter **Hilfe** schaltest du sie wieder ein oder setzt sie
+zurück. Die Tipps einer Ansicht holst du jederzeit zurück: über **Tipps** am
+rechten Rand der Statusleiste oder den Befehl „Tipps dieser Ansicht zeigen" in
+der Command Bar.
 
 Fast alles erreichst du auch über die **[[Command Bar]]**. Öffne sie mit
 **Strg+P** (auf dem Mac **Cmd+P**), tippe los und springe zu einem Modul, einem

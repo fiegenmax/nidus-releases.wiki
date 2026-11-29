@@ -3,8 +3,9 @@
 Der Export gibt dein Weltwissen als Dateien heraus, damit du es außerhalb von
 Nidus weiterverwenden, sichern oder in ein anderes Werkzeug übernehmen kannst.
 
-Du öffnest ihn über **Rausgeben** und wählst die Kachel **Export** („Nachschlagewerk
-als Dateien"). Dann legst du drei Dinge fest:
+Du öffnest ihn über **Import & Export** und wählst die Zeile **Projekt als
+Dateien**. In der Command-Bar heißt der Befehl „Projekt als Dateien exportieren".
+Dann legst du drei Dinge fest:
 
 - **Was** — welche deiner Worldbuilding-Kategorien ausgegeben werden. Du kannst
   alle nehmen oder einzelne abwählen.
@@ -23,8 +24,8 @@ Einträgen als klickbare Links funktionieren.
 JSON gibt dieselben Daten strukturiert aus. Dieses Format eignet sich, wenn du
 deine Welt maschinell weiterverarbeiten willst.
 
-## Und das Manuskript?
+## Manuskript
 
 Der Export betrifft dein Weltwissen, nicht deinen Fließtext. Dein **Manuskript**
 zu einem zusammenhängenden Dokument zusammenzufügen ist ein eigener Weg (siehe
-[[Kompilieren]].)
+[[Dokument erstellen]].) Ein E-Book für deine Leser machst du unter [[Buch setzen]].

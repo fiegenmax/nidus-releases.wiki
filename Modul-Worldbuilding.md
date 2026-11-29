@@ -11,9 +11,9 @@ Die Seitenleiste links zeigt deine Kategorien und Einträge als Baum. Über
 eine Kategorie kannst du auch **aus einer Vorlage** erstellen. Per Rechtsklick
 öffnest du dieselben Aktionen samt Umbenennen und Löschen.
 
-Einträge und Unterkategorien ordnest du per Ziehen um. Eine Kategorie, die noch
-Inhalt enthält, lässt sich nicht direkt löschen. Du musst vorher ihre Einträge und Unterkategorien wegräumen. Gelöschtes landet zunächst im Papierkorb (siehe
-[[FAQ]]).
+Einträge und Unterkategorien ordnest du per Ziehen um. Löschst du eine Kategorie,
+wandert sie mitsamt ihren Einträgen und Unterkategorien in den Papierkorb — von
+dort kannst du alles wiederherstellen (siehe [[FAQ]]).
 
 Ganz oben durchsuchst du das ganze Projekt nach Kategorien und Einträgen.
 

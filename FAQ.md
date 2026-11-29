@@ -7,7 +7,7 @@ Entwicklung läuft mit **Claude Code**, dem Kommandozeilen-Werkzeug von Anthropi
 in dem Claude beim Programmieren mitarbeitet.
 
 **Warum.** Nidus ist als Solo-Projekt ziemlich umfangreich: ein Datenmodell mit
-selbst gebauten Kategorien, mehrere Module, ein Editor, Export und Kompilieren.
+selbst gebauten Kategorien, mehrere Module, ein Editor und der Export.
 Claude Code hilft dabei, dieses Pensum zu einer Person zu stemmen. Es schreibt
 Code, baut Tests, findet Fehler und arbeitet Umbauten aus, statt dass alles von
 Hand entsteht.
@@ -60,12 +60,12 @@ Nidus signiert ist, sollte das Problem verschwinden.
 ## Wie sichere ich mein Projekt?
 
 Nidus kann automatisch Sicherungen anlegen. In den Einstellungen unter
-**Sicherung** aktivierst du Backups, wählst den Backup-Ordner und legst fest, wie
-oft gesichert wird. Nidus behält eine einstellbare Anzahl an Ständen; aus
-jedem kannst du das ganze Projekt **wiederherstellen**. Der aktuelle Stand wird
+**Sicherung** schaltest du die Sicherungen ein, wählst den Sicherungsordner und
+legst fest, wie oft gesichert wird. Nidus behält eine einstellbare Anzahl an
+Sicherungen; aus jeder kannst du das ganze Projekt **wiederherstellen**. Der aktuelle Stand wird
 dabei vorher noch einmal gesichert.
 
-Der Backup-Ordner sollte außerhalb deines Projektordners liegen, damit die
+Der Sicherungsordner sollte außerhalb deines Projektordners liegen, damit die
 Sicherung nicht dasselbe Schicksal teilt wie das Original.
 
 Gelöschte Kategorien, Einträge, Ordner und Szenen sind nicht sofort weg: Sie
@@ -76,7 +76,8 @@ leerst.
 
 Weil dein Projekt aus normalen Dateien besteht, kann deine Cloud dieselbe Datei
 auf zwei Geräten unterschiedlich verändern. Erkennt Nidus so einen Konflikt,
-behält es deine Version und legt die fremde als `.conflict` daneben. Über **Konflikte auflösen** entscheidest du je Fall, welche Version
+behält es deine Version und legt die fremde als `.conflict-…`-Datei (mit Zeitstempel
+im Namen) daneben. Über **Konflikte auflösen** entscheidest du je Fall, welche Version
 bleibt.
 
 Am einfachsten vermeidest du das, indem du ein Projekt nicht gleichzeitig auf
@@ -86,11 +87,22 @@ auf dem nächsten Gerät weiterarbeitest.
 ## Kann ich das Aussehen ändern?
 
 Ja. In den Einstellungen unter **Darstellung** wählst du ein **Theme**. Neben den
-hellen und dunklen Grundthemes gibt es die drei dunkelgrünen Varianten
-**Moorhexe**, **Krähenfeder** und **Nebelmoor** sowie das Paletten-Trio
-**Rabenblüte** (Schwarz mit Orchideen-Rosé), **Irrlicht** (Kohle mit Limonen-Neon)
-und **Nachtbeere** (Pflaume mit Petrol). Im **Theme-Editor** baust du dir
-außerdem ein eigenes Theme, wahlweise ausgehend von einer Vorlage.
+Grundthemes gibt es die drei dunkelgrünen Varianten **Moorhexe**,
+**Krähenfeder** und **Nebelmoor**, das dunkle Paletten-Trio **Rabenblüte**
+(Schwarz mit Orchideen-Rosé), **Irrlicht** (Kohle mit Limonen-Neon) und
+**Nachtbeere** (Pflaume mit Petrol) sowie drei helle: **Seekarte**
+(Kartenpapier mit Tintenblau und Messing), **Nebelflieder** (Flieder mit
+Immergrün-Violett) und **Herbarium** (Leinen mit Blattgrün). Dazu kommt das
+Paar **Nachtfalter** (Mitternachtsblau mit Koralle) und **Tagfalter** (Rosa
+mit Weinrot), das dieselbe Palette einmal dunkel und einmal hell auslegt. Sechs
+weitere stammen aus Fotos und Farbkarten: dunkel **Aschenglut** (Kohle mit
+Glutrot), **Nachtfeuer** (Dunkelbraun mit Feuerorange) und **Rosenmond**
+(Pflaume mit Rosé), hell **Oberlicht** (grauer Marmor mit Terrakotta),
+**Seerose** (Creme mit Petrol und Fuchsia) und **Sonnenstein** (Sandstein mit
+Himmelsblau). Aus einem Herbstfoto kommt das Paar **Herbsthimmel** (Abendblau
+mit Laubgelb) und **Goldlaub** (Laubgelb mit Himmelsblau), das die beiden
+Farben einmal dunkel und einmal hell vertauscht. Im **Theme-Editor** baust du
+dir außerdem ein eigenes Theme, wahlweise ausgehend von einer Vorlage.
 
 ## Wie aktualisiere ich Nidus?
 

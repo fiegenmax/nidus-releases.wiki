@@ -1,12 +1,12 @@
 # Kernkonzepte
 
-Ein paar Begriffe tauchen in Nidus überall auf. Wenn du sie einmal verstanden
-hast, ergibt sich der Rest von allein.
+Diese Begriffe kommen in allen Modulen von Nidus vor.
 
 ## Kategorien
 
 Eine Kategorie bündelt gleichartige Dinge deiner Welt: alle Figuren, alle Orte,
-alle Völker. Du legst die Kategorien selbst an. Nur deine Fantasie setzt die Grenzen.
+alle Völker. Du legst die Kategorien selbst an. Für den Anfang gibt es Vorlagen
+für Person, Ort und Ereignis.
 
 Kategorien können ineinander verschachtelt sein. Eine Kategorie „Orte" kann zum
 Beispiel Unterkategorien „Städte" und „Wälder" haben. Im Baum links siehst du
@@ -81,6 +81,6 @@ hierauf** auf, mit einem direkten Sprung dorthin.
 ## Deine Daten
 
 Ein Projekt ist ein Ordner mit lesbaren Dateien. Eine Datei pro Eintrag, pro
-Szene, pro Notiz. Nichts steckt in einer undurchsichtigen Datenbank. Das macht
+Szene, pro Notiz-Board. Nichts steckt in einer undurchsichtigen Datenbank. Das macht
 den Ordner cloud-tauglich (siehe [[Erste Schritte]]) und sorgt dafür, dass deine
 Welt dir gehört, auch außerhalb von Nidus.

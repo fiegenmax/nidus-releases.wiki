@@ -108,4 +108,4 @@ umgekehrt jederzeit als fertigen Plan.
 ## Weiter
 
 - Die Karten und Szenen dahinter gehören zum [[Modul Schreiben]].
-- Deinen Plan als gestaltetes Dokument gibst du über [[Kompilieren]] aus.
+- Deinen Plan als gestaltetes Dokument gibst du über [[Dokument erstellen]] aus.

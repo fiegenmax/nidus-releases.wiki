@@ -12,5 +12,6 @@
 
 - [[Command Bar]]
 - [[Export]]
-- [[Kompilieren]]
+- [[Dokument erstellen]]
+- [[Buch setzen]]
 - [[FAQ]]

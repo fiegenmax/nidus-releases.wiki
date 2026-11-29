@@ -12,5 +12,5 @@ Cloud synchronisieren kannst.
 - **Module:** [[Modul Worldbuilding]], [[Modul Schreiben]], [[Modul Planen]], [[Modul Notizen]].
 - **[[Command Bar]]:** alles per Tastatur finden und ausführen.
 - **[[Export]]:** deine Welt als Markdown oder JSON herausgeben.
-- **[[Kompilieren]]:** dein Manuskript zu einem Dokument zusammenfügen.
+- **[[Dokument erstellen]]:** dein Manuskript zu einem Dokument zusammenfügen.
 - **[[FAQ]]:** häufige Fragen und Problemlösungen.

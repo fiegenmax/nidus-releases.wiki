@@ -7,13 +7,16 @@ das Werkzeug zu wechseln.
 
 Die Seitenleiste links zeigt dein Manuskript als Baum aus **Ordnern** und
 **Szenen**. Ordner bilden die Gliederung (etwa Teile und Kapitel), Szenen tragen
-den Text. Über den Baum legst du neue Ordner und Szenen an und ordnest sie per
-Ziehen um.
+den Text. Die Knöpfe oben rechts neben **Manuskript** legen eine neue Szene oder
+einen neuen Ordner an und klappen alle Ordner ein oder aus. Per Ziehen ordnest
+du den Baum um.
 
 Hast du schon woanders geschrieben, kannst du **importieren**: ein Word-, RTF-,
 ODT-, Markdown- oder Text-Dokument oder ein ganzes Scrivener-Projekt. Beim Import
 eines Dokuments entscheidest du, ob alles zu einer einzigen Szene wird oder ob
-Nidus es an den Überschriften in Ordner und Szenen aufteilt.
+Nidus es an den Überschriften in Ordner und Szenen aufteilt. Den Import startest
+du aus jedem Modul über **Import & Export** und die Zeile **Manuskript
+importieren** oder über die Befehlsleiste.
 
 ## Der Editor
 
@@ -21,7 +24,9 @@ Eine Szene öffnest du mit einem Klick; geschrieben wird im Editor in der Mitte.
 Über die Formatierungsleiste setzt du Schriftart und -größe sowie Fett, Kursiv,
 Unterstrichen und Durchgestrichen, Textfarbe und Markierung. Als Absatzformate
 gibt es Absatz, Überschriften, Zitat, Ausrichtung, Aufzählungen und
-nummerierte Listen, dazu einen Szenenwechsel als Trenner im Text.
+nummerierte Listen, dazu einen Szenenwechsel als Trenner im Text. Passt die
+Leiste nicht in eine Reihe, liegen die selteneren Formate hinter dem Knopf **⋯**
+(Weitere Formatierung).
 
 Welche Schrift und welche Abstände neue Szenen bekommen, legst du als
 **Editor-Standard** in den Einstellungen fest. Jede Szene behält ihr eigenes
@@ -35,21 +40,21 @@ anheften: Text markieren und anheften oder in die Randspalte doppelklicken.
 
 ## Die Manuskript-Übersicht
 
-Neben dem Editor gibt es eine tabellarische Übersicht über das ganze Manuskript:
-Oben in der Schreibfläche wechselst du zwischen **Editor** und **Übersicht**. Die
-Übersicht zeigt eine Zeile je Ordner und Szene — mit Status, Wortzahl, einem
-Notiz-Hinweis und „Zuletzt geändert". Ordner-Zeilen fassen ihren Teilbaum
-zusammen (Wortsumme und wie viele Szenen fertig sind); die Summenzeile unten
-zählt den sichtbaren Ausschnitt.
+Neben dem Editor gibt es eine tabellarische Übersicht über das ganze Manuskript.
+Du erreichst sie über den Baum links: Ganz oben steht die Zeile **Manuskript** —
+ein Klick darauf zeigt das ganze Buch als Tabelle. Die Übersicht zeigt eine Zeile
+je Ordner und Szene — mit Status, Wortzahl, einem Notiz-Hinweis und „Zuletzt
+geändert". Ordner-Zeilen fassen ihren Teilbaum zusammen (Wortsumme und wie viele
+Szenen fertig sind); die Summenzeile unten zählt den sichtbaren Ausschnitt.
+
+Was rechts steht, bestimmt also allein deine Auswahl im Baum: **Manuskript** das
+ganze Buch, ein **Ordner** dessen Ausschnitt, eine **Szene** den Editor.
 
 - **Eingrenzen:** Ein Klick auf einen Ordner im Baum links zeigt nur dessen
   Inhalt; über die Leiste darüber kommst du zurück zum ganzen Manuskript.
 - **Status direkt setzen:** Den Szenen-Status änderst du direkt in der Zeile —
   ohne die Szene zu öffnen.
 - **Zur Szene springen:** Ein Klick auf eine Szenen-Zeile öffnet sie im Editor.
-
-Der gewählte Modus (Editor/Übersicht) bleibt gespeichert; sobald du eine Szene
-auswählst — auch über die Suche —, landest du wieder im Editor.
 
 ## Fokus-Modus
 
@@ -77,5 +82,5 @@ herunter.
 ## Wortziele und Statistik
 
 Nidus zählt deine Wörter je Szene und insgesamt. Ein Schreibziel und deine
-Fortschritte — Wörter pro Tag, Tempo bis zur Deadline — siehst du im Dashboard
+Fortschritte — Wörter pro Tag, Tempo bis zur Frist — siehst du im Dashboard
 und in der Statistik.

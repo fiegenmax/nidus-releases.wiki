@@ -1,8 +1,7 @@
 # Command-Bar
 
-Die Command-Bar ist das schnellste Werkzeug in Nidus: ein Suchfeld, über das du
-Befehle ausführst, zu Inhalten springst und Neues anlegst, ohne die Maus zu
-brauchen.
+Die Command-Bar ist ein Suchfeld, über das du Befehle ausführst, zu Inhalten
+springst und Neues anlegst, ohne die Maus zu brauchen.
 
 ## Öffnen
 
@@ -15,8 +14,9 @@ Tipp los, und die Treffer erscheinen darunter. Mit **Esc** schließt du sie wied
 Deine Eingabe durchsucht mehrere Sorten von Treffern auf einmal, gruppiert nach
 Abschnitten:
 
-- **Befehle** wie ein Modul öffnen, Exportieren, „Welt kompilieren", den
-  Theme-Editor öffnen oder eine Sicherung anlegen.
+- **Befehle** wie ein Modul öffnen, „Import & Export", „Welt als Dokument
+  exportieren", „Manuskript importieren", den Theme-Editor öffnen oder eine
+  Sicherung anlegen.
 - **Einträge** aus deinem Worldbuilding, mit Sprung direkt zum Eintrag.
 - **Szenen** aus deinem Manuskript.
 - **Zuletzt** benutzte Ziele, damit du oft Besuchtes ohne Tippen wiederfindest.
@@ -24,9 +24,10 @@ Abschnitten:
 
 ## Direkt anlegen
 
-Findet deine Eingabe nichts Passendes, bietet dir die Command-Bar an, es neu
-anzulegen. Aus „Aktionen" heraus erstellst du so einen Eintrag, eine Kategorie,
-eine Szene oder eine Notiz mit dem eingetippten Titel. Legst du einen Eintrag an,
+Ist ein Projekt geöffnet, bietet dir die Command-Bar zu jeder Eingabe unter
+„Aktionen" zusätzlich an, sie neu anzulegen — auch dann, wenn es schon Treffer
+gibt. So erstellst du einen Eintrag, eine Kategorie, eine Szene oder eine Notiz
+mit dem eingetippten Titel direkt aus der Suche heraus. Legst du einen Eintrag an,
 fragt Nidus noch „In welche Kategorie?" und lässt dich die Kategorie suchen oder
 gleich mit anlegen.
 
