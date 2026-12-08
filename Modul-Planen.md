@@ -80,9 +80,14 @@ Nidus nach: Auf Wunsch übernimmt der Plan die Abschnitts-Namen der Vorlage
 (ersetzt die Namen der obersten Ebene; nicht rückgängig zu machen). Ohne diese
 Option bleiben alle Abschnitts-Namen unverändert.
 
-Einer Karte weist du Beats im Bearbeiten-Popover zu. Einen fertigen Plan sicherst
-du über „Als Vorlage speichern" als eigene Vorlage und verwendest ihn in anderen
-Projekten wieder.
+Eigene Beats legst du in den Zeitlinien an: Ein Klick auf „Beats n/m" öffnet die
+Beat-Spur, dort fügt „+ Beat" einen neuen Beat hinzu. Einer Karte weist du Beats
+im Bearbeiten-Popover zu.
+
+Das Gerüst eines Plans sicherst du über „Als Vorlage speichern" als eigene
+Vorlage und verwendest es in anderen Projekten wieder. Die Vorlage enthält die
+Abschnitte und Beats des Plans, aber keine Karten. Eine Szene, die du in der
+Gliederung über „+ Szene" anlegst, ist eine Karte und wandert deshalb nicht mit.
 
 ## POV und Labels
 
